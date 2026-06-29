@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Weather Dashboard</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <div class="container">
+
+        <h1>🌤 Weather Dashboard</h1>
+
+        <div class="search-box">
+            <input type="text" id="city" placeholder="Enter city name" autocomplete="off">
+            <button id="searchBtn">Search</button>
+        </div>
+
+        <div id="weatherCard" class="weather-card" style="display:none;">
+
+            <h2 id="cityName"></h2>
+
+            <img id="weatherIcon" alt="Weather Icon">
+
+            <p><strong>Temperature:</strong> <span id="temp"></span></p>
+
+            <p><strong>Humidity:</strong> <span id="humidity"></span></p>
+
+            <p><strong>Wind Speed:</strong> <span id="wind"></span></p>
+
+            <p><strong>Condition:</strong> <span id="description"></span></p>
+
+        </div>
+
+        <p id="error"></p>
+
+    </div>
+
+    <script src="script.js"></script>
+
+</body>
+
+</html>
